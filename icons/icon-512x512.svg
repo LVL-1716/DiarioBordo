@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="grad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e88e5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#42a5f5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fundo arredondado -->
+  <rect width="512" height="512" rx="100" fill="url(#grad512)"/>
+  
+  <!-- Ícone de diário/caderno -->
+  <g transform="translate(128, 100)">
+    <!-- Caderno -->
+    <rect x="25" y="25" width="206" height="270" rx="15" fill="#ffffff" opacity="0.95"/>
+    
+    <!-- Linhas do caderno -->
+    <line x1="55" y1="90" x2="201" y2="90" stroke="#1e88e5" stroke-width="6" stroke-linecap="round"/>
+    <line x1="55" y1="130" x2="201" y2="130" stroke="#1e88e5" stroke-width="6" stroke-linecap="round"/>
+    <line x1="55" y1="170" x2="201" y2="170" stroke="#1e88e5" stroke-width="6" stroke-linecap="round"/>
+    <line x1="55" y1="210" x2="201" y2="210" stroke="#1e88e5" stroke-width="6" stroke-linecap="round"/>
+    <line x1="55" y1="250" x2="160" y2="250" stroke="#1e88e5" stroke-width="6" stroke-linecap="round"/>
+    
+    <!-- Espiral do caderno -->
+    <rect x="0" y="25" width="25" height="270" rx="8" fill="#ffffff" opacity="0.9"/>
+    <circle cx="12.5" cy="60" r="5" fill="#1e88e5"/>
+    <circle cx="12.5" cy="100" r="5" fill="#1e88e5"/>
+    <circle cx="12.5" cy="140" r="5" fill="#1e88e5"/>
+    <circle cx="12.5" cy="180" r="5" fill="#1e88e5"/>
+    <circle cx="12.5" cy="220" r="5" fill="#1e88e5"/>
+    <circle cx="12.5" cy="260" r="5" fill="#1e88e5"/>
+  </g>
+</svg>

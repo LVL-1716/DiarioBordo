@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1e88e5">
+    <meta name="description" content="Aplicativo para registro de atividades diárias">
+    <title>Diário de Bordo</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192x192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📔 Diário de Bordo</h1>
+            <button id="installBtn" class="install-button" style="display: none;">
+                Instalar App
+            </button>
+        </header>
+
+        <main>
+            <!-- Formulário para criar entrada -->
+            <section class="form-section">
+                <h2>Nova Entrada</h2>
+                <form id="entryForm">
+                    <div class="form-group">
+                        <label for="title">Título</label>
+                        <input 
+                            type="text" 
+                            id="title" 
+                            name="title" 
+                            placeholder="Digite o título da entrada"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Descrição</label>
+                        <textarea 
+                            id="description" 
+                            name="description" 
+                            rows="5"
+                            placeholder="Descreva sua atividade..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Data</label>
+                        <input 
+                            type="date" 
+                            id="date" 
+                            name="date" 
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Adicionar Entrada</button>
+                </form>
+            </section>
+
+            <!-- Lista de entradas -->
+            <section class="entries-section">
+                <h2>Minhas Entradas</h2>
+                <div id="entriesList" class="entries-list">
+                    <!-- Entradas serão inseridas aqui via JavaScript -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Diário de Bordo PWA &copy; 2025</p>
+            <p id="onlineStatus" class="status-online">● Online</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
